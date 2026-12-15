@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lagarto · Gestão de vendas de filmes</title>
+<meta name="description" content="App para quem revende DVD e Blu-ray: clientes, pedidos, cobrança, estoque com código de barras e etiqueta de envio. Android e Windows, pagamento único.">
+<meta property="og:title" content="Lagarto · Gestão de vendas de filmes">
+<meta property="og:description" content="Suas vendas de filmes, organizadas. No celular e no computador.">
+<meta property="og:image" content="https://lagarto.app.br/img/icone.png">
+<meta name="theme-color" content="#0E1512">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="logo" href="#"><img src="img/icone.png" alt=""><span>lagarto</span></a>
+    <nav>
+      <a class="so-largo" href="#recursos">O que faz</a>
+      <a class="so-largo" href="#novidades">Novidades</a>
+      <a class="so-largo" href="#perguntas">Dúvidas</a>
+      <a class="so-largo" href="#baixar">Baixar</a>
+      <a class="botao pequeno" href="#comprar">Comprar</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="heroi">
+  <div class="wrap">
+    <div>
+      <h1>Suas vendas de filmes, organizadas.</h1>
+      <p class="lead">Quem comprou o quê, quem já pagou e quem está te enrolando. O Lagarto foi feito para quem vende DVD e Blu-ray pelo WhatsApp e pelo Instagram e não aguenta mais caçar venda na planilha.</p>
+      <div class="acoes">
+        <a class="botao" href="#comprar">Comprar licença vitalícia</a>
+        <a class="botao fantasma" href="#baixar">Testar 7 dias grátis</a>
+      </div>
+      <p class="nota">Pagamento único. Sem mensalidade.</p>
+    </div>
+    <div class="celulares" aria-hidden="true">
+      <img src="img/clientes.webp" alt="">
+      <img src="img/pedidos.webp" alt="">
+    </div>
+  </div>
+</section>
+
+<section id="recursos">
+  <div class="wrap">
+    <div class="titulo"><h2>O básico</h2></div>
+    <div class="telas">
+      <figure><img src="img/clientes.webp" alt="Lista de clientes com o valor em aberto de cada um" loading="lazy"><figcaption><b>Clientes</b>Quem comprou, quanto pagou e quanto ainda deve.</figcaption></figure>
+      <figure><img src="img/pedidos.webp" alt="Lista de pedidos com filme, cliente, preço e situação" loading="lazy"><figcaption><b>Pedidos</b>Filme, formato, preço e data. Dá para marcar vários como pagos de uma vez.</figcaption></figure>
+      <figure><img src="img/perfil.webp" alt="Perfil do cliente com total, pago e em aberto" loading="lazy"><figcaption><b>Perfil do cliente</b>Tudo o que a pessoa já comprou com você.</figcaption></figure>
+      <figure><img src="img/cobrancas.webp" alt="Lista de cobranças com botões Cobrar, Cobrei e Adiar" loading="lazy"><figcaption><b>Cobranças</b>Quem está devendo há mais tempo, com a mensagem pronta para o WhatsApp.</figcaption></figure>
+    </div>
+    <p class="extra">Funciona no Android e no Windows com a mesma conta, em até 3 aparelhos, e continua funcionando sem internet. Se você já tem tudo numa planilha, dá para importar do Excel ou do Google Planilhas e exportar de volta quando quiser.</p>
+  </div>
+</section>
+
+<section id="novidades" class="novidades">
+  <div class="wrap">
+    <div class="titulo">
+      <p class="selo">Versão 3.0 · dezembro de 2026</p>
+      <h2>O que tem de novo</h2>
+    </div>
+
+    <div class="recurso">
+      <img src="img/estoque.webp" alt="Tela de estoque com a quantidade de cada filme e o código de barras" loading="lazy">
+      <div>
+        <h3>Estoque pelo código de barras</h3>
+        <p>Aponta a câmera para o código atrás da caixa e o filme aparece. Se o código estiver raspado ou a câmera não pegar, dá para digitar os números, e o app confere se estão certos antes de salvar.</p>
+        <p>O estoque baixa sozinho quando você lança a venda. Na aba Acabou ficam os títulos que zeraram.</p>
+      </div>
+    </div>
+
+    <div class="recurso inverso">
+      <img src="img/edicao.webp" alt="Pedido com espaço para foto da capa e da contracapa" loading="lazy">
+      <div>
+        <h3>Qual edição é essa?</h3>
+        <p>Tem filme que saiu por três distribuidoras diferentes com o mesmo nome. Agora você tira foto da capa e da contracapa e ela fica ligada ao código de barras.</p>
+        <p>As fotos vão para um banco compartilhado entre os vendedores do Lagarto. Quando outra pessoa ler o mesmo código, já vê a foto. Foto errada pode ser denunciada e sai do ar.</p>
+      </div>
+    </div>
+
+    <div class="recurso">
+      <div class="par">
+        <img src="img/frete.webp" alt="Cotação de frete com Mini Envios, PAC, SEDEX e Jadlog" loading="lazy">
+        <img src="img/envios.webp" alt="Lista de envios com código de rastreio e botão de imprimir" loading="lazy">
+      </div>
+      <div>
+        <h3>Etiqueta de envio sem sair do app</h3>
+        <p>Ligado à sua conta da SuperFrete, o Lagarto cota o frete com o endereço do cliente e os discos do pedido, gera a etiqueta, paga com o saldo da carteira e manda para a impressora. Funciona com impressora comum e com térmica.</p>
+        <p>O código de rastreio entra no pedido e você manda para o cliente pelo WhatsApp com um toque. Quando o pacote é postado ou entregue, o status muda sozinho.</p>
+      </div>
+    </div>
+
+    <div class="recurso inverso">
+      <img src="img/filtros.webp" alt="Filtros de pedidos por formato e ordem" loading="lazy">
+      <div>
+        <h3>Filtros</h3>
+        <p>Só DVD, só Blu-ray, do mais caro para o mais barato, ordem alfabética, só os lacrados, só os que vieram de locadora. O botão fica num canto da tela de pedidos e não atrapalha quem não usa.</p>
+      </div>
+    </div>
+
+    <div class="recurso">
+      <img src="img/brinde.webp" alt="Pedido de brinde com o tipo: pôster, luva, card, chaveiro" loading="lazy">
+      <div>
+        <h3>Brinde, 4K e Locadora</h3>
+        <p>Brinde agora tem tipo: pôster, luva, card, chaveiro, adesivo. O 4K ganhou formato próprio, separado do Blu-ray.</p>
+        <p>E tem a marcação Locadora, igual à de Lacrado, para os discos que vieram de locadora. Se você ainda aluga filme, dá para ligar o aluguel nos Ajustes, e aí o disco alugado não sai do estoque.</p>
+      </div>
+    </div>
+
+    <div class="recurso largo">
+      <h3>Planilha no computador</h3>
+      <p>No Windows, os pedidos também podem ser vistos como planilha. Você edita direto na célula, anda com as setas, copia e cola do Excel e escolhe quais colunas aparecem. Se preferir a lista normal, é só trocar no botão do lado dos filtros.</p>
+      <img src="img/planilha.webp" alt="Pedidos em formato de planilha no computador, com o menu de colunas" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="preco" id="comprar">
+  <div class="wrap">
+    <div class="oferta">
+      <p class="rotulo">Licença vitalícia</p>
+      <p class="valor" id="preco">R$ 449,90</p>
+      <p class="parcelas">ou 3x de R$ 149,97 sem juros no cartão</p>
+      <ul>
+        <li>Pagamento único, sem mensalidade</li>
+        <li>Todas as atualizações</li>
+        <li>Android e Windows, até 3 aparelhos</li>
+        <li>Pix, cartão de crédito ou boleto</li>
+        <li>Parcele em até 18x (a partir de 4x com juros)</li>
+      </ul>
+    </div>
+    <form class="compra" id="form-compra" novalidate>
+      <h3>Comprar</h3>
+      <div class="escolha" role="radiogroup" aria-label="Para quem é a licença">
+        <input type="radio" name="tipo" id="tipo-eu" value="lifetime" checked>
+        <label for="tipo-eu"><b>Para mim</b><small>Ativa na sua conta</small></label>
+        <input type="radio" name="tipo" id="tipo-presente" value="gift_lifetime">
+        <label for="tipo-presente"><b>Presente</b><small>Recebo uma chave para dar</small></label>
+      </div>
+      <label for="email">E-mail</label>
+      <input type="email" id="email" name="email" autocomplete="email" inputmode="email" placeholder="seuemail@exemplo.com" required>
+      <p class="ajuda" id="ajuda-eu">Use o mesmo e-mail da sua conta no Lagarto. Se ainda não tiver conta, crie depois com este e-mail: a licença já estará lá.</p>
+      <p class="ajuda" id="ajuda-presente" hidden>A chave de ativação chega neste e-mail. Quem receber usa em "Tem uma chave? Use aqui".</p>
+      <p class="erro" id="erro" role="alert"></p>
+      <button class="botao" type="submit" id="pagar">Ir para o pagamento</button>
+      <p class="seguro"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Pagamento seguro pelo Mercado Pago.</p>
+    </form>
+  </div>
+</section>
+
+<section id="perguntas">
+  <div class="wrap">
+    <div class="titulo"><h2>Dúvidas</h2></div>
+    <details><summary>Posso testar antes de comprar?</summary><p>Sim. Baixe o app e crie uma conta: são 7 dias grátis com tudo liberado. Depois do teste seus dados continuam guardados e dá para consultar, mas para cadastrar e editar é preciso a licença.</p></details>
+    <details><summary>Como a licença chega depois de pagar?</summary><p>Assim que o Mercado Pago aprova o pagamento, a licença é ativada na conta com o e-mail que você informou. No app, abra Ajustes, toque na licença e em "Verificar minha compra". No Pix e no cartão é na hora; no boleto, quando o banco compensar.</p></details>
+    <details><summary>Em quantos aparelhos posso usar?</summary><p>Em até 3 aparelhos ao mesmo tempo, entre celulares Android e computadores Windows. Trocou de aparelho? É só sair da conta no antigo.</p></details>
+    <details><summary>Funciona sem internet?</summary><p>Funciona. Tudo o que você fizer fica no aparelho e é enviado para a sua conta quando a internet voltar.</p></details>
+    <details><summary>Já tenho tudo numa planilha. Perco o que fiz?</summary><p>Não. O Lagarto importa planilhas do Excel e do Google Planilhas, mesmo cada uma organizada de um jeito: você diz qual coluna é o quê e confere antes de importar.</p></details>
+    <details><summary>E se eu me arrepender?</summary><p>Você tem 7 dias depois da compra para pedir o dinheiro de volta, como garante o Código de Defesa do Consumidor. É só escrever para admin@lagarto.app.br.</p></details>
+    <details><summary>Preciso pagar alguma coisa a mais para usar as etiquetas?</summary><p>Para o Lagarto, não. O frete você paga para a SuperFrete, com o saldo da sua conta lá. É preciso ter uma conta na SuperFrete e ligar ela no app em Ajustes.</p></details>
+    <details><summary>As fotos que eu tiro aparecem para outros vendedores?</summary><p>As fotos da capa e da contracapa, sim. É isso que ajuda todo mundo a saber qual edição é. Seus clientes, preços e pedidos ficam só na sua conta e ninguém mais vê.</p></details>
+    <details><summary>Tem para iPhone?</summary><p>Ainda não. Por enquanto o Lagarto é para Android e Windows. Mac também não tem, por enquanto.</p></details>
+  </div>
+</section>
+
+<section class="baixar" id="baixar">
+  <div class="wrap">
+    <div class="titulo"><h2>Baixar o Lagarto</h2><p>Instale, crie sua conta e use 7 dias grátis.</p></div>
+    <div class="grade">
+      <div class="cartao">
+        <h3>Android</h3>
+        <p>Celulares Android 8 ou mais novos. O Android pede para permitir a instalação: toque em Configurações e ative "Permitir desta fonte".</p>
+        <a class="botao" id="link-android" href="#baixar">Baixar para Android</a>
+      </div>
+      <div class="cartao">
+        <h3>Windows</h3>
+        <p>Windows 10 ou 11. Se o Windows avisar que o app é desconhecido, clique em "Mais informações" e depois em "Executar assim mesmo".</p>
+        <a class="botao" id="link-windows" href="#baixar">Baixar para Windows</a>
+      </div>
+      <div class="cartao">
+        <h3>Precisa de ajuda?</h3>
+        <p>Escreva para admin@lagarto.app.br que a gente responde.</p>
+        <a class="botao fantasma" href="mailto:admin@lagarto.app.br">Mandar e-mail</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Lagarto · lagarto.app.br</span>
+    <nav><a href="termos.html">Termos de uso</a><a href="privacidade.html">Privacidade</a><a href="mailto:admin@lagarto.app.br">Contato</a></nav>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script>
+(function () {
+  var c = window.LAGARTO || {};
+  if (c.android) document.getElementById('link-android').href = c.android;
+  if (c.windows) document.getElementById('link-windows').href = c.windows;
+
+  var form = document.getElementById('form-compra');
+  var email = document.getElementById('email');
+  var erro = document.getElementById('erro');
+  var pagar = document.getElementById('pagar');
+  var ajudaEu = document.getElementById('ajuda-eu');
+  var ajudaPresente = document.getElementById('ajuda-presente');
+
+  form.addEventListener('change', function () {
+    var presente = form.tipo.value === 'gift_lifetime';
+    ajudaEu.hidden = presente;
+    ajudaPresente.hidden = !presente;
+  });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    erro.textContent = '';
+    var v = email.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) { erro.textContent = 'Digite um e-mail válido.'; email.focus(); return; }
+    pagar.disabled = true;
+    pagar.textContent = 'Abrindo o Mercado Pago…';
+    fetch(c.checkout, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ product: form.tipo.value, email: v })
+    }).then(function (r) { return r.json(); }).then(function (d) {
+      if (d && d.url) { window.location.href = d.url; return; }
+      throw new Error();
+    }).catch(function () {
+      erro.textContent = 'Não deu para abrir o pagamento agora. Tente de novo em instantes.';
+      pagar.disabled = false;
+      pagar.textContent = 'Ir para o pagamento';
+    });
+  });
+})();
+</script>
+</body>
+</html>
